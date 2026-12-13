@@ -1,47 +1,138 @@
 <!DOCTYPE html>
-<html lang="Pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Food Peek: hambúrguer artesanal no Rio de Janeiro. Blend de 160g, pão brioche e molhos da casa. Peça pelo WhatsApp.">
     <link rel="stylesheet" href="style.css">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-
-    <title>Food Peek</title>
+    <title>Food Peek | Hambúrguer artesanal</title>
 </head>
 <body>
-    <head>
+    <header>
         <nav class="navigation">
-            <a href="#" class="logo">F<span>oo</span>D P<span>ee</span>K</a>
+            <a href="#inicio" class="logo">F<span>oo</span>D P<span>ee</span>K</a>
             <ul class="nav-menu">
-                <li class="nav-item"><a href="#">Home</a></li>
-                <li class="nav-item"><a href="#">About</a></li>
-                <li class="nav-item"><a href="#">Menu</a></li>
-                <li class="nav-item"><a href="#">Contato</a></li>
-                <div class="search">
-                    <input type="text" class="search-input">
-                    <i class='bx bx-search-alt-2'></i>
-                </div>
+                <li class="nav-item"><a href="#inicio">Início</a></li>
+                <li class="nav-item"><a href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a href="#cardapio">Cardápio</a></li>
+                <li class="nav-item"><a href="#contato">Contato</a></li>
+                <li class="nav-item nav-cta"><a href="#cardapio" class="home-btn">Pedir agora</a></li>
             </ul>
-            <div class="menu">
+            <button class="menu" type="button" aria-label="Abrir menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
+            </button>
         </nav>
-    </head>
+    </header>
+
     <main>
-        <section class="home">
+        <section class="home" id="inicio">
             <div class="home-text">
-                <h4 class="text-h4">Welcome to FooD PeeK</h4>
-                <h1 class="text-h1">Different spices for diferent tastes </h1>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod error veniam in voluptatem magni quisquam</p>
-                <a href="#" class="home-btn">Order yours</a>
+                <h4 class="text-h4">Hambúrguer artesanal no Rio</h4>
+                <h1 class="text-h1">Sabores diferentes para cada fome</h1>
+                <p>Blend de 160g feito na casa, pão brioche tostado na manteiga e molhos que a gente mesmo prepara. Peça pelo WhatsApp e receba quentinho.</p>
+                <div class="home-actions">
+                    <a href="#cardapio" class="home-btn">Ver cardápio</a>
+                    <a href="#contato" class="home-link">Horários e entrega <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
             </div>
             <div class="home-img">
-                <img src="img/imagem.png" alt="hamburguer">
+                <img src="img/imagem.png" alt="Hambúrguer com alface, tomate, queijo e cebola roxa">
+            </div>
+        </section>
+
+        <section class="about" id="sobre">
+            <h2 class="section-title">Feito na hora, do jeito certo</h2>
+            <div class="about-grid">
+                <div class="about-item">
+                    <i class='bx bx-bowl-hot'></i>
+                    <h3>Carne da casa</h3>
+                    <p>Blend bovino moído todo dia e grelhado na chapa, no ponto que você pedir.</p>
+                </div>
+                <div class="about-item">
+                    <i class='bx bx-baguette'></i>
+                    <h3>Pão brioche</h3>
+                    <p>Macio por dentro e tostado na manteiga, para segurar o recheio até a última mordida.</p>
+                </div>
+                <div class="about-item">
+                    <i class='bx bx-cycling'></i>
+                    <h3>Entrega rápida</h3>
+                    <p>Embalagem que mantém o calor e a batata crocante até chegar na sua casa.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section" id="cardapio">
+            <h2 class="section-title">Cardápio</h2>
+            <ul class="menu-list">
+                <li class="menu-row">
+                    <div>
+                        <h3>Peek Clássico</h3>
+                        <p>Blend 160g, queijo prato, alface, tomate e maionese da casa.</p>
+                    </div>
+                    <span class="price">R$ 29,90</span>
+                </li>
+                <li class="menu-row">
+                    <div>
+                        <h3>Cheddar Bacon</h3>
+                        <p>Blend 160g, cheddar cremoso, bacon crocante e cebola caramelizada.</p>
+                    </div>
+                    <span class="price">R$ 34,90</span>
+                </li>
+                <li class="menu-row">
+                    <div>
+                        <h3>Duplo Peek</h3>
+                        <p>Dois blends de 120g, queijo em dobro, picles e molho especial.</p>
+                    </div>
+                    <span class="price">R$ 39,90</span>
+                </li>
+                <li class="menu-row">
+                    <div>
+                        <h3>Veggie da Horta</h3>
+                        <p>Hambúrguer de grão-de-bico, rúcula, tomate assado e maionese de ervas.</p>
+                    </div>
+                    <span class="price">R$ 31,90</span>
+                </li>
+                <li class="menu-row">
+                    <div>
+                        <h3>Batata rústica</h3>
+                        <p>Porção com páprica defumada e molho barbecue.</p>
+                    </div>
+                    <span class="price">R$ 16,90</span>
+                </li>
+            </ul>
+            <a href="#contato" class="home-btn menu-btn">Fazer meu pedido</a>
+        </section>
+
+        <section class="contact" id="contato">
+            <h2 class="section-title">Peça agora</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <i class='bx bx-time-five'></i>
+                    <h3>Horário</h3>
+                    <p>Terça a domingo<br>das 18h às 23h30</p>
+                </div>
+                <div class="contact-item">
+                    <i class='bx bx-map'></i>
+                    <h3>Onde estamos</h3>
+                    <p>Rio de Janeiro, RJ<br>Entrega e retirada no balcão</p>
+                </div>
+                <div class="contact-item">
+                    <i class='bx bxl-whatsapp'></i>
+                    <h3>WhatsApp</h3>
+                    <p>Faça seu pedido e acompanhe a entrega pelo WhatsApp.</p>
+                    <a href="https://wa.me/?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20na%20Food%20Peek." target="_blank" rel="noreferrer" class="home-btn">Chamar no WhatsApp</a>
+                </div>
             </div>
         </section>
     </main>
+
+    <footer class="footer">
+        <p>Food Peek · Projeto de demonstração criado por <a href="https://github.com/GabrielVeneza" target="_blank" rel="noreferrer">Gabriel Oliveira</a></p>
+    </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
